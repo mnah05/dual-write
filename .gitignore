@@ -1,0 +1,16 @@
+# binaries
+main
+*.exe
+
+# Go
+vendor/
+*.test
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
